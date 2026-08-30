@@ -1,0 +1,32 @@
+edad = int(input("Ingrese su edad: "))
+ciudad = input("Ingrese su ciudad: ").strip().lower()
+
+# Beca A
+if edad >= 18 and ciudad in ("bogota", "bogotá"):
+    print("Beca A: Si aplica")
+else:
+    print("Beca A: No aplica")
+
+# Beca B
+if edad < 30 and ciudad == "medellin":
+    print("Beca B: Si aplica")
+else:
+    print("Beca B: No aplica")
+
+# Beca C
+if edad > 15 or ciudad == "cali":
+    print("Beca C: Si aplica")
+else:
+    print("Beca C: No aplica")
+
+# Beca D
+if 18 <= edad <= 45 and ciudad == "barranquilla":
+    print("Beca D: Si aplica")
+else:
+    print("Beca D: No aplica")
+
+# Beca E
+if edad < 30 and ciudad in ("bogota", "bogotá", "cali"):
+    print("Beca E: Si aplica")
+else:
+    print("Beca E: No aplica")
